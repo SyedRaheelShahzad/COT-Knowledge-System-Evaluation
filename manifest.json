@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "project": "The Coordinates of Thought",
+  "author": "Syed Raheel Shahzad",
+  "orcid": "https://orcid.org/0009-0001-7323-1577",
+  "homepage": "https://coordinatesofthought.com/",
+  "scope": "Frozen curated public source snapshot; no new primary data distributed here",
+  "datasets": {
+    "D16": {
+      "id": "D16",
+      "title": "The Coordinates of Thought: Philosophical Knowledge System Coverage and Quality Benchmark - 66 Metrics, 131 Coordinates and Evidence-Sensitive Graph Analysis",
+      "figshare_doi": "10.6084/m9.figshare.35479297",
+      "figshare_url": "https://doi.org/10.6084/m9.figshare.35479297",
+      "huggingface_url": "https://huggingface.co/datasets/CoordinatesOfThought/D16-Philosophy-Knowledge-Quality-Benchmark",
+      "huggingface_revision": "cf130f31e8dec25c37bb1e0da3cc7eb83fb50e4e",
+      "license": "CC-BY-4.0",
+      "snapshot": "2026-12-21",
+      "tables": [
+        {
+          "name": "metric_register",
+          "default": true,
+          "rows": 66,
+          "columns": [
+            "metric_id",
+            "dimension",
+            "label",
+            "numerator",
+            "denominator",
+            "unit",
+            "rate_percent",
+            "measurement_kind",
+            "assessment",
+            "source_dataset",
+            "interpretation_limit"
+          ],
+          "csv": "metric_register.csv",
+          "csv_sha256": "91eb802bd585db340847e3c0ed90adcf39cbd399f83f2187c942e765110c7d0f",
+          "parquet": "metric_register.parquet",
+          "parquet_sha256": "d3db30e7712346d3b4764f2df6c42bade002e11d977d9c765d2e6cade3abfabb"
+        },
+        {
+          "name": "coordinate_coverage",
+          "default": false,
+          "rows": 131,
+          "columns": [
+            "coordinate_address",
+            "coordinate_title",
+            "source_url",
+            "root_id",
+            "root_label",
+            "source_contested_flag",
+            "direct_mapped_thinkers",
+            "mapped_thinker_triples",
+            "displayed_argument_entries",
+            "historical_glossary_entries",
+            "D14_thematic_links",
+            "D15_thematic_links",
+            "all_three_core_modalities",
+            "core_modalities_present"
+          ],
+          "csv": "coordinate_coverage.csv",
+          "csv_sha256": "c2100553dfa043de09d02ec3a836667e88935640063489505e149c643676c887",
+          "parquet": "coordinate_coverage.parquet",
+          "parquet_sha256": "1abde06fd528d6015ac36246b1b342f15f1670d00bf23ff2f77de4c849fb2b5a"
+        },
+        {
+          "name": "evidence_admission_sensitivity",
+          "default": false,
+          "rows": 4,
+          "columns": [
+            "scenario_id",
+            "label",
+            "retained_nodes",
+            "retained_triples",
+            "excluded_triples",
+            "nonisolated_nodes",
+            "isolated_nodes",
+            "weak_components",
+            "largest_weak_component",
+            "connected_coordinates",
+            "scope"
+          ],
+          "csv": "evidence_admission_sensitivity.csv",
+          "csv_sha256": "bbcafcb5bca5ef6b991e8245e8c8ea1ab3ec9d28c0df3ab655683a10cbd959a5",
+          "parquet": "evidence_admission_sensitivity.parquet",
+          "parquet_sha256": "905d870cb23577046d67d2b3841413ce8b2498aa14fe9bb7d9d416f3d0a3d4da"
+        },
+        {
+          "name": "evidence_status_profile",
+          "default": false,
+          "rows": 20,
+          "columns": [
+            "source_dataset",
+            "evidence_status",
+            "assertion_count"
+          ],
+          "csv": "evidence_status_profile.csv",
+          "csv_sha256": "f05fc90aee3b7ccaf7a3c683cabebb186a4f0c1124da6f6863572ce6fabcc11e",
+          "parquet": "evidence_status_profile.parquet",
+          "parquet_sha256": "e8ee70418abc792ca0ffab612c42c5b74b45b5dd961444056af137b43ec6cd14"
+        },
+        {
+          "name": "method_references",
+          "default": false,
+          "rows": 3,
+          "columns": [
+            "ref_id",
+            "title",
+            "author",
+            "year",
+            "doi",
+            "url",
+            "role"
+          ],
+          "csv": "method_references.csv",
+          "csv_sha256": "c0c32d32092e4f9f93bc756f3fbfc3cec29f540f45d5fd0c1ca4fab195b18ce7",
+          "parquet": "method_references.parquet",
+          "parquet_sha256": "1a41eca95e7b9f8a44585504fe79d0415654a8d29807a19dcd7abea5fa177ee2"
+        },
+        {
+          "name": "node_type_profile",
+          "default": false,
+          "rows": 18,
+          "columns": [
+            "node_type",
+            "node_count",
+            "with_neighbors",
+            "isolated_count",
+            "outgoing_triples",
+            "incoming_triples",
+            "distinct_neighbor_incidence",
+            "max_distinct_neighbors",
+            "mean_distinct_neighbors",
+            "nonempty_source_url"
+          ],
+          "csv": "node_type_profile.csv",
+          "csv_sha256": "adca79d71b21a3d578e76d26d6a8d0e024fd4763259a02334141fb6320aebc12",
+          "parquet": "node_type_profile.parquet",
+          "parquet_sha256": "82dcb7a6b722cb6758cb34c926e1165a0f38eb17bea90b6baec79315e281b3d9"
+        },
+        {
+          "name": "not_measured",
+          "default": false,
+          "rows": 9,
+          "columns": [
+            "dimension",
+            "reason",
+            "required_evidence"
+          ],
+          "csv": "not_measured.csv",
+          "csv_sha256": "96519142eb381b8d487586fdc3d381bd843c4a727f243cbef821bf90b94830b2",
+          "parquet": "not_measured.parquet",
+          "parquet_sha256": "c0d7b7aa113013d03afa2732995c7583394f3f7f6ce878dd9b20d2205004a211"
+        },
+        {
+          "name": "predicate_integrity",
+          "default": false,
+          "rows": 31,
+          "columns": [
+            "predicate",
+            "allowed_type_pairs",
+            "triple_count",
+            "subject_count",
+            "object_count",
+            "with_evidence",
+            "assertions",
+            "multiple_assertion_edges",
+            "source_datasets"
+          ],
+          "csv": "predicate_integrity.csv",
+          "csv_sha256": "caf44ee339fa2b1ed4790924d0b05161e7d48044eb00173ab93c72fcbadeaaf6",
+          "parquet": "predicate_integrity.parquet",
+          "parquet_sha256": "06e899a5509432c87bd51f3e741ac0b973fe2bc1183f34472d243d7074370ae2"
+        },
+        {
+          "name": "research_paper_lineage",
+          "default": false,
+          "rows": 30,
+          "columns": [
+            "paper_id",
+            "title",
+            "canonical_doi",
+            "canonical_url",
+            "author",
+            "role_in_D16",
+            "source_status",
+            "assertion_limit"
+          ],
+          "csv": "research_paper_lineage.csv",
+          "csv_sha256": "6c8f28db0f34f9be7de240a58c7a1fe135dfd553c10a1f676587ce7ce33d1e76",
+          "parquet": "research_paper_lineage.parquet",
+          "parquet_sha256": "6b755de7c51fcb39b856d49688526ede67843e1825e804a59de9e5dc700d16e4"
+        },
+        {
+          "name": "review_queue",
+          "default": false,
+          "rows": 36,
+          "columns": [
+            "metric_id",
+            "label",
+            "observed",
+            "eligible",
+            "not_observed",
+            "disposition",
+            "corrective_rule",
+            "interpretation_limit"
+          ],
+          "csv": "review_queue.csv",
+          "csv_sha256": "6fe49c0b73e61b9242f953b758b58b01a758b630125e8dd1db4667cba575ed71",
+          "parquet": "review_queue.parquet",
+          "parquet_sha256": "579f2256e9eeb583ae057ec5df44515fc0b28509f748d2d9a591d5092790e80e"
+        },
+        {
+          "name": "root_coverage",
+          "default": false,
+          "rows": 6,
+          "columns": [
+            "root_id",
+            "root_label",
+            "coordinates",
+            "with_mapped_thinker",
+            "with_displayed_argument",
+            "with_historical_glossary",
+            "with_all_three",
+            "with_D14_thematic_link",
+            "with_D15_thematic_link",
+            "source_contested_flags",
+            "mapped_thinker_triples",
+            "argument_link_incidence",
+            "glossary_link_incidence"
+          ],
+          "csv": "root_coverage.csv",
+          "csv_sha256": "e20e88cf2da1ade2fda8c3660aca2896b683a0219f13065c14f155b550277178",
+          "parquet": "root_coverage.parquet",
+          "parquet_sha256": "4f578a63b857014a6e8da0e759a0a14036c1ff97f124e04982c329170e725aeb"
+        },
+        {
+          "name": "series_dataset_lineage",
+          "default": false,
+          "rows": 15,
+          "columns": [
+            "dataset_id",
+            "dataset_descriptor",
+            "creator",
+            "doi",
+            "canonical_url",
+            "record_status",
+            "role_in_D16",
+            "relation",
+            "status_limit"
+          ],
+          "csv": "series_dataset_lineage.csv",
+          "csv_sha256": "331f01f244e755e75dec0b8a69d47631c59331f8af864fc1afce7d075f27e5cc",
+          "parquet": "series_dataset_lineage.parquet",
+          "parquet_sha256": "4c5b818a8884cc55344d24851493149b427b0131ba07444683bf8e54f67ded4b"
+        },
+        {
+          "name": "source_fixity_manifest",
+          "default": false,
+          "rows": 30,
+          "columns": [
+            "source_file",
+            "sha256",
+            "evidence_scope",
+            "source_dataset"
+          ],
+          "csv": "source_fixity_manifest.csv",
+          "csv_sha256": "9570f969e295228e7c5705f2183f6c0b54877392bacd418e811fd6d0167942b7",
+          "parquet": "source_fixity_manifest.parquet",
+          "parquet_sha256": "e641e137cacd5f45d6d890f2180144a7b3fa601b8bda42dc53f7d23c5fe0d93b"
+        },
+        {
+          "name": "synthetic_integrity_controls",
+          "default": false,
+          "rows": 12,
+          "columns": [
+            "control",
+            "target_rule",
+            "expected_all_records_pass",
+            "observed_all_records_pass",
+            "observed_numerator",
+            "observed_denominator",
+            "result"
+          ],
+          "csv": "synthetic_integrity_controls.csv",
+          "csv_sha256": "1a120b89f3644853b55a043d9fd8a694431f8e3ad169e06fc31c82b8b40dd293",
+          "parquet": "synthetic_integrity_controls.parquet",
+          "parquet_sha256": "c5d9f62d1cc5b74c912b2409dfdb4ad0c1abffad15bf3f80dc8602eb36eb84cd"
+        },
+        {
+          "name": "uncertainty_breakdowns",
+          "default": false,
+          "rows": 43,
+          "columns": [
+            "breakdown",
+            "category",
+            "count",
+            "total",
+            "source_dataset"
+          ],
+          "csv": "uncertainty_breakdowns.csv",
+          "csv_sha256": "ce910f6249e82a709f053b0392739717a40e47164d8dc92a715107ee915815df",
+          "parquet": "uncertainty_breakdowns.parquet",
+          "parquet_sha256": "97b0a309674709c97061894e5b19f4aed13597f16cbc7a63e8bb90f245a75df1"
+        },
+        {
+          "name": "wxr_identity_concordance",
+          "default": false,
+          "rows": 3,
+          "columns": [
+            "node_type",
+            "wxr_count",
+            "graph_count",
+            "exact_key_title_url",
+            "wxr_only",
+            "graph_only",
+            "same_key_different_title_or_url"
+          ],
+          "csv": "wxr_identity_concordance.csv",
+          "csv_sha256": "c65fa8066f37480360f1504df5b326239895b0657c24555c3d42c4e4706e247d",
+          "parquet": "wxr_identity_concordance.parquet",
+          "parquet_sha256": "22a0c696ae3254247d8c1b9b55cdd38b240c34b0a7d8397ff82de1dfbf69dc4e"
+        }
+      ]
+    }
+  }
+}

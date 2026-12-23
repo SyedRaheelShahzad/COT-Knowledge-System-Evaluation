@@ -1,0 +1,23 @@
+{
+  "validation_type": "offline original public release copies; no independent peer review or remote validation",
+  "date": "2026-12-23",
+  "status": "PASS",
+  "test": "quality.py --root",
+  "result": {
+    "status": "PASS",
+    "metrics": 66,
+    "structural_gates": 16,
+    "control_records": 12,
+    "scenarios": 4,
+    "coordinates": 131,
+    "coordinates_with_all_three_reported_modalities": 131,
+    "unmeasured_dimensions": 9,
+    "measurement_kinds": {
+      "structural_gate": 16,
+      "coverage_indicator": 50
+    },
+    "limits": "Rechecks arithmetic and internal consistency of published D16 reports; does not rerun D12 graph or certify philosophical accuracy."
+  },
+  "release_selftest": "PASS",
+  "reproduce": "python selftest.py --root data"
+}

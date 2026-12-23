@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this software, cite its repository and the appropriate canonical
+  Figshare dataset DOI.
+title: 'The Coordinates of Thought: Philosophical Knowledge System Evaluation'
+type: software
+authors:
+- family-names: Shahzad
+  given-names: Syed Raheel
+  orcid: https://orcid.org/0009-0001-7323-1577
+version: 0.1.0
+date-released: '2026-12-23'
+repository-code: https://github.com/SyedRaheelShahzad/COT-Knowledge-System-Evaluation
+url: https://coordinatesofthought.com/
+license: MIT
+keywords:
+- philosophy
+- global philosophy
+- comparative philosophy
+- digital humanities
+- knowledge representation
+- Coordinates of Thought
+- Syed Raheel Shahzad
+references:
+- type: data
+  title: 'The Coordinates of Thought: Philosophical Knowledge System Coverage and
+    Quality Benchmark - 66 Metrics, 131 Coordinates and Evidence-Sensitive Graph Analysis'
+  authors:
+  - family-names: Shahzad
+    given-names: Syed Raheel
+  doi: 10.6084/m9.figshare.35479297
+  url: https://doi.org/10.6084/m9.figshare.35479297
+  year: 2026

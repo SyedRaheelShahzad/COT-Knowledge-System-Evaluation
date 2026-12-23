@@ -1,0 +1,3 @@
+# Rights and source scope
+
+The MIT License applies to this newly authored software. Repository documentation and original metadata compilation are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except third-party material or source datasets governed by their respective rights statements. The linked public datasets are independently licensed CC BY 4.0 within their original declared scope. Neither license extends to the complete manuscript, website prose, third-party texts, unpublished research or production source code. Attribute Syed Raheel Shahzad and The Coordinates of Thought and cite the relevant canonical dataset DOI. No dataset binary files are included.
